@@ -1,0 +1,42 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  color: #e5e7eb;
+  background: radial-gradient(circle at top, #1f2937 0, #020617 55%, #000 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  background: radial-gradient(circle at top, #020617 0, #020617 45%, #000 100%);
+}
+
+#root {
+  width: 100%;
+  max-width: 1180px;
+  padding: 2.5rem 1.5rem 3rem;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
